@@ -9,14 +9,17 @@
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Questrial&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Google+Sans:wght@400;500;700&display=swap" rel="stylesheet">
 <link rel="canonical" href="https://been.mx/">
 <meta property="og:type" content="website"><meta property="og:site_name" content="Been"><meta property="og:locale" content="es_MX">
 <meta property="og:title" content="Bolsas y empaques flexibles personalizados | Been Monterrey"><meta property="og:description" content="Fabricamos pouches, bolsas poly y bobinas impresas con tu marca, con impresión flexográfica y digital. Pide tu cotización con Been en Nuevo León.">
 <meta property="og:url" content="https://been.mx/"><meta property="og:image" content="https://been.mx/img/empaque1.png">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Organization","name":"BEEN","legalName":"Bolsas y Empaques Especiales del Norte, S.A. de C.V.","url":"https://been.mx/","logo":"https://been.mx/img/logo2.webp","telephone":"+52-81-8882-5818","email":"ventas@been.mx","address":{"@type":"PostalAddress","streetAddress":"Av. A. Ruiz Cortines Pte. 339-2, Col. Adolfo Prieto","postalCode":"67120","addressLocality":"Guadalupe","addressRegion":"N.L.","addressCountry":"MX"},"geo":{"@type":"GeoCoordinates","latitude":25.7035365,"longitude":-100.258766}}
+{"@context":"https://schema.org","@graph":[{"@type":["Organization","LocalBusiness"],"@id":"https://been.mx/#org","name":"BEEN","alternateName":"Been Empaques","legalName":"Bolsas y Empaques Especiales del Norte, S.A. de C.V.","description":"Fabricante mexicano de empaque flexible: pouches, bolsas poly, bolsas convencionales, bolsa 6 sellos y bobinas laminadas impresas con impresión flexográfica y digital.","url":"https://been.mx/","logo":"https://been.mx/img/logo2.webp","image":["https://been.mx/img/empaque1.png","https://been.mx/img/empaque2.png"],"telephone":"+52-81-8882-5818","email":"ventas@been.mx","foundingDate":"2007","address":{"@type":"PostalAddress","streetAddress":"Av. A. Ruiz Cortines Pte. 339-2, Col. Adolfo Prieto","postalCode":"67120","addressLocality":"Guadalupe","addressRegion":"Nuevo León","addressCountry":"MX"},"geo":{"@type":"GeoCoordinates","latitude":25.7035365,"longitude":-100.258766},"hasMap":"https://www.google.com/maps/place/BEEN+-+Bolsas+Y+Empaques+Especiales+Del+Norte,+S.A.+De+C.V./@25.7035365,-100.2609547,17z/data=!3m1!4b1!4m5!3m4!1s0x8662955b03d30d71:0xcdc4a1d9654041da!8m2!3d25.7035365!4d-100.258766","areaServed":{"@type":"Country","name":"México"},"knowsLanguage":["es","en"],"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday"],"opens":"08:00","closes":"18:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":"Saturday","opens":"09:00","closes":"13:00"}],"contactPoint":[{"@type":"ContactPoint","contactType":"sales","telephone":"+52-81-8882-5818","email":"ventas@been.mx","areaServed":"MX","availableLanguage":["es","en"]},{"@type":"ContactPoint","contactType":"sales","email":"sales@been.mx","areaServed":"US","availableLanguage":["en","es"]}],"knowsAbout":["Empaque flexible","Stand up pouch","Pouch tres sellos","Pouch cocción microondas","Pouch fuelle inferior","Bolsas poly","Bolsa 6 sellos","Bobinas laminadas impresas","Impresión flexográfica","Impresión digital"]},{"@type":"WebSite","@id":"https://been.mx/#web","url":"https://been.mx/","name":"Been","inLanguage":["es-MX","en"],"publisher":{"@id":"https://been.mx/#org"}}]}
 </script>
+<meta name="theme-color" content="#603394">
+<meta name="geo.region" content="MX-NLE"><meta name="geo.placename" content="Guadalupe, Nuevo León"><meta name="geo.position" content="25.7035365;-100.258766"><meta name="ICBM" content="25.7035365, -100.258766">
+<meta property="og:locale:alternate" content="en_US"><meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="img/icon.png" type="image/png" >
 <style>
 :root{--p:#603394;--w:#fff;--l:#d4c4e0;--g:#595959;--ink:#2a1a3d;--pd:#3e2063;
@@ -60,7 +63,7 @@ header{position:sticky;top:0;z-index:50;padding:0 var(--gut);height:0;display:fl
 .hero::before{content:"";position:absolute;width:620px;height:620px;right:-140px;top:-120px;border-radius:50%;background:radial-gradient(circle,var(--l),transparent 68%);opacity:.55}
 .hero::after{content:"";position:absolute;width:420px;height:420px;left:-160px;bottom:-200px;border-radius:50%;background:var(--pd);filter:blur(30px)}
 .hero .wrap{position:relative;z-index:1;display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(32px,6vw,80px);align-items:center}
-.hero h1{color:var(--w);font-size:clamp(40px,6.2vw,80px);font-weight:400}
+.hero h1{color:var(--w);font-size:clamp(40px,6.2vw,80px);font-weight:400; }
 .hero p.lead{font-size:clamp(17px,1.6vw,20px);color:var(--l);max-width:34em;margin:24px 0 32px}
 .hero .acts{display:flex;flex-wrap:wrap;gap:14px}
 .hero .acts .btn-o{color:var(--w)}
@@ -190,6 +193,9 @@ footer a:hover{color:var(--w);text-decoration:underline}
 
 .mbar{display:none}
 
+@media(min-width: 961px){
+.hero h1{margin-top: -150px;}
+}
 @media(max-width:960px){
 .menu,.nav>.btn{display:none}
 .burger{display:block}
@@ -220,6 +226,9 @@ ol.steps,footer .wrap{grid-template-columns:1fr}
 @media(max-width:560px){.wa{bottom:86px;right:14px}}
 @media(prefers-reduced-motion:reduce){.pic{animation:none}.wa{animation:none}*{transition:none!important;scroll-behavior:auto!important}}
 </style>
+<link rel="stylesheet" href="css/ui.css">
+<script>document.documentElement.classList.add('js')</script>
+<script src="js/ui.js" defer></script>
 </head>
 <body>
 
@@ -255,7 +264,7 @@ ol.steps,footer .wrap{grid-template-columns:1fr}
 
     <div class="hside">
       <div class="pics">
-        <figure class="pic pic1"><div class="ph"></div><img src="img/empaque1.png" alt="Bolsas y empaques fabricados por Been" data-i18n-attr="alt:img1" onerror="this.remove()"></figure>
+        <figure class="pic pic1"><div class="ph"></div><img src="img/empaque1.png" fetchpriority="high" alt="Bolsas y empaques fabricados por Been" data-i18n-attr="alt:img1" onerror="this.remove()"></figure>
         <figure class="pic pic2"><div class="ph b2"></div><img src="img/empaque2.png" alt="Empaque impreso por Been" data-i18n-attr="alt:img2" onerror="this.remove()"></figure>
       </div>
     <form class="qform" data-f id="cotizar" novalidate>
@@ -263,7 +272,7 @@ ol.steps,footer .wrap{grid-template-columns:1fr}
         <div class="f"><label for="n" data-i18n="f.name">Nombre</label><input id="n" name="nombre" autocomplete="name" required maxlength="80"></div>
         <div class="row2">
           <div class="f"><label for="e" data-i18n="f.email">Correo</label><input id="e" name="correo" type="email" autocomplete="email" required maxlength="120"></div>
-          <div class="f"><label for="t" data-i18n="f.phone">Teléfono / WhatsApp</label><input id="t" name="tel" type="tel" autocomplete="tel" maxlength="20"></div>
+          <div class="f"><label for="t" data-i18n="f.phone">Teléfono / WhatsApp</label><input id="t" name="tel" type="tel" autocomplete="tel" maxlength="20" minlength="8" pattern="[0-9+\(\)\s\-]{8,20}" required></div>
         </div>
         <div class="row2">
           <div class="f"><label for="pr" data-i18n="f.prod">Producto</label><select id="pr" name="producto" required>
@@ -385,7 +394,7 @@ ol.steps,footer .wrap{grid-template-columns:1fr}
             </optgroup>
           </select></div>
           <div class="f"><label for="cv" data-i18n="f.vol">Volumen (piezas)</label><input id="cv" name="volumen" type="number" inputmode="numeric" step="1" required><small class="hint" aria-live="polite"></small></div>
-          <div class="f"><label for="cm" data-i18n="f.msg">Mensaje</label><textarea id="cm" name="mensaje" maxlength="800"></textarea></div>
+          <div class="f"><label for="cm" data-i18n="f.msg">Mensaje</label><textarea id="cm" name="mensaje" maxlength="800" required></textarea></div>
           <div class="f chk"><label><input type="checkbox" name="priv" required><span data-i18n="f.priv">Acepto el <a href="privacidad.html" target="_blank" rel="noopener">Aviso de privacidad</a></span></label></div>
         <div class="f"><button type="button" class="cap" data-cap aria-pressed="false"><span class="box"></span><span data-i18n="f.cap">No soy un robot</span></button></div>
         <input class="hp" name="web" tabindex="-1" autocomplete="off" aria-hidden="true">

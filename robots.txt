@@ -1,4 +1,6 @@
 User-agent: *
 Allow: /
+Disallow: /email-template.html
+Disallow: /404.html
 
 Sitemap: https://been.mx/sitemap.xml
