@@ -2,18 +2,18 @@
 var d=document,root=d.documentElement,still=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
 root.classList.add('js');
 
-var nav=d.getElementById('nav');
-function onScroll(){if(nav)nav.classList.toggle('scrolled',window.scrollY>40)}
+var hdr=d.querySelector('header');
+function onScroll(){if(hdr)hdr.classList.toggle('scrolled',window.scrollY>8)}
 window.addEventListener('scroll',onScroll,{passive:true});onScroll();
 
 var groups=[
-  ['.hero h1,.hero .lead,.hero .acts,.top h1,.top p',''],
+  ['.hero-copy>*,.top .wrap>*',''],
   ['.pics,.qform','zoomin'],
   ['.strip li',''],
-  ['.sh,.why h2,.contact h2,.cta h2,.cta p,.cta .acts,.sec h2,.sec .wrap>p,.sec .two>div>p,.sec .two>div>.check',''],
-  ['.why dt,.why dd','lft'],
+  ['.sh,.why .stick,.faq .stick,.contact h2,.cta .box,.sec h2,.sec .wrap>p,.sec .two>div>p,.sec .two>div>.check,.center',''],
+  ['.why dt,.why dd,.faq details','lft'],
   ['.cat,.card,.map,.side,.info>div,ol.steps li','zoomin'],
-  ['.two>.photo,.gal>.photo','mask'],
+  ['.two>.photo,.gal>.photo','zoomin'],
   ['footer .wrap>div','']
 ];
 var els=[];

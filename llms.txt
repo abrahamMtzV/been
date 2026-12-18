@@ -1,20 +1,27 @@
 # BEEN – Bolsas y Empaques Especiales del Norte, S.A. de C.V.
 
-> Empresa 100% mexicana fabricante de empaque flexible personalizado, fundada en 2007 en Monterrey, Nuevo León, con más de 45 años de experiencia en la industria del empaque, principalmente para la industria alimenticia.
+> Empresa familiar 100% mexicana fabricante de empaque flexible personalizado, fundada en 2007 en Monterrey, Nuevo León, con más de 45 años de experiencia en la industria del empaque, principalmente para la industria alimenticia.
 
-## Productos
-- Pouches: stand up pouch, pouch tres sellos, pouch cocción microondas (con válvula), pouch fuelle inferior
-- Bolsas: bolsas convencionales, bolsas poly, bolsa 6 sellos
-- Bobinas laminadas impresas (frente y reverso)
-- Impresión flexográfica (hasta 8 colores, desde 300 kg) e impresión digital CMYK + W (desde 1,000 piezas)
-- Materiales especializados: metalizado transparente, metalizado UHB, laminaciones especializadas
+## Productos terminados
+- Bobinas impresas para envasado automático: impresión por frente y reverso, núcleos de 3" y 6", digital desde 40 kg y flexografía desde 300 kg
+- Pouches: stand up pouch, pouch tres sellos, pouch para cocción en microondas (válvula de vapor con microperforado de medio milímetro), pouch con fuelle inferior
+- Bolsa tradicional tipo T o almohada (sello traslape o sello aleta) y bolsa 6 sellos
+- Impresión flexográfica (hasta 8 colores, desde 300 kg) e impresión digital CMYK + blanco (desde 1,000 piezas)
+
+## Especialidades
+- Metalizado transparente, metalizado UHB (ultra alta barrera), laminaciones de 4 capas, empaque que conserva el calor, sellos reforzados para polvos, líquidos y grasas
+- Formulario de especialidades: https://been.mx/#especialidades
+
+## Servicios
+- Asesoría en impresión de empaques
+- Capacitación técnica para el funcionamiento de máquinas envasadoras (clientes con consumo recurrente)
 
 ## Contacto
 - Dirección: Av. A. Ruiz Cortines Pte. 339-2, Col. Adolfo Prieto, C.P. 67120, Guadalupe, N.L., México
 - Teléfono y WhatsApp: +52 81 8882 5818
 - Correo: ventas@been.mx (México), sales@been.mx (EE. UU.)
-- Horario: lunes a viernes 8:00 a 18:00, sábados 9:00 a 13:00 (hora del Centro)
-- Envíos a todo México
+- Horario de atención a clientes: lunes a viernes de 9:00 a 17:00 (hora del Centro)
+- Envíos en la República Mexicana
 
 ## Páginas
 - [Inicio y cotización](https://been.mx/)
